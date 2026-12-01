@@ -1,0 +1,9 @@
+{
+  "version": "1.4.6",
+  "date": "2026-12-01",
+  "notes": "## Snapwright 1.4.6\n\n- **Automatic updates:** Snapwright checks for new versions when it starts and can update itself (Update now / Skip this version). You can also use **Check for updates…** in the tray menu or the editor's Help menu.\n- **One editor window:** new captures open in the editor that's already open. Unsaved captures wait in the library strip with an **UNSAVED** badge until you save them.\n- **The capture window stays open** when a capture opens in the editor.\n- **Countdown:** switch it on or off and choose its length (1–60 s), for screenshots and recordings.\n- Arrows are no longer tapered by default.\n- The editor's top bar wraps onto more rows instead of hiding options in narrow windows.\n",
+  "url": "https://raw.githubusercontent.com/Validator-Risen/snapwright-releases/main/versions/1.4.6/Snapwright.exe",
+  "size": 2033152,
+  "sha256": "de16a00f4aa695a0835471a220df03995652a6c7b12a454c26c179621fd9e2f5",
+  "page": "https://github.com/Validator-Risen/snapwright-releases"
+}
