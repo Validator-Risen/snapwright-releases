@@ -1,9 +1,9 @@
 {
-  "version": "1.4.7",
-  "date": "2026-12-01",
-  "notes": "## Snapwright 1.4.7\n\n- **The capture window always comes back:** whenever a capture opens in the editor, the capture window reappears in front of it, so its Tools (Step Capture, Grab Text, Screen Ruler and so on) are always reachable. This applies to captures from hotkeys, the dock and the editor's New Capture, even if the window was closed beforehand.\n- You can turn this off in Preferences with \"Keep the capture window open when the editor opens\".\n",
-  "url": "https://raw.githubusercontent.com/Validator-Risen/snapwright-releases/main/versions/1.4.7/Snapwright.exe",
-  "size": 2033152,
-  "sha256": "49f2a9aba3f33e0cc2ce1d97c00d3178b55512d88a56a4eac0c7def3c4ebe264",
+  "version": "1.4.8",
+  "date": "2026-12-02",
+  "notes": "## Snapwright 1.4.8\n\n- **The recording bar can't go missing any more.** While a video or GIF is set up or recording, Snapwright keeps checking that the bar is fully on a screen. If it's hidden, off-screen or under a taskbar (seen with multiple monitors), it moves to the bottom of the monitor you're recording.\n- **Keyboard backup:** **Shift+F9** now starts the recording from the ready state, and **Shift+F10** cancels. Once recording, they still pause and stop. The bar shows the hint.\n- **Diagnostics:** each recording writes `recorder.log` in `%APPDATA%\\Snapwright` with your monitor layout and where the bar went. It helps if a problem ever needs looking into.\n",
+  "url": "https://raw.githubusercontent.com/Validator-Risen/snapwright-releases/main/versions/1.4.8/Snapwright.exe",
+  "size": 2037760,
+  "sha256": "108adf681c43e4cac433f656ccc4e06e8e0fe1c8cd851f03a19b8278d277cea2",
   "page": "https://github.com/Validator-Risen/snapwright-releases"
 }
