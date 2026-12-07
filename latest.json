@@ -1,9 +1,9 @@
 {
-  "version": "1.4.9",
-  "date": "2026-12-02",
-  "notes": "## Snapwright 1.4.9\n\n- **GIFs now play as GIFs inside Snapwright.** Recorded GIFs were always saved animated, but clicking one in the editor's library opened only its first frame in the editor, so it looked like a still picture. Animated GIFs now open in a new **GIF player**:\n  - Play/Pause (Space) and frame-by-frame stepping (‹ › or the arrow keys when paused)\n  - **Edit this frame** sends the current frame to the editor\n  - **Show in folder** and **Open with…**\n- **After recording a GIF**, it opens in the player (when \"After recording\" is set to open it).\n- GIFs with only one frame, such as a screenshot saved as .gif, still open in the editor.\n",
-  "url": "https://raw.githubusercontent.com/Validator-Risen/snapwright-releases/main/versions/1.4.9/Snapwright.exe",
+  "version": "1.4.10",
+  "date": "2026-12-07",
+  "notes": "## Snapwright 1.4.10\n\n- **Capture dock after starting with Windows:** when Snapwright starts at sign-in, it can be up before the taskbar and displays have settled, which could leave the dock blank, misplaced or under the taskbar. For its first 30 seconds Snapwright now re-places and redraws the dock every couple of seconds, and again whenever Windows Explorer restarts.\n",
+  "url": "https://raw.githubusercontent.com/Validator-Risen/snapwright-releases/main/versions/1.4.10/Snapwright.exe",
   "size": 2049024,
-  "sha256": "1e114132dfad56108806586cdf82cf19ec99128ab191674015956bf1ef6297e8",
+  "sha256": "a39e0ae91ece9e7365d72a8090d24ff1c591b2a3335fc33dd8553a37b65b643d",
   "page": "https://github.com/Validator-Risen/snapwright-releases"
 }
