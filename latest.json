@@ -1,9 +1,9 @@
 {
-  "version": "1.4.10",
-  "date": "2026-12-07",
-  "notes": "## Snapwright 1.4.10\n\n- **Capture dock after starting with Windows:** when Snapwright starts at sign-in, it can be up before the taskbar and displays have settled, which could leave the dock blank, misplaced or under the taskbar. For its first 30 seconds Snapwright now re-places and redraws the dock every couple of seconds, and again whenever Windows Explorer restarts.\n",
-  "url": "https://raw.githubusercontent.com/Validator-Risen/snapwright-releases/main/versions/1.4.10/Snapwright.exe",
-  "size": 2049024,
-  "sha256": "a39e0ae91ece9e7365d72a8090d24ff1c591b2a3335fc33dd8553a37b65b643d",
+  "version": "1.4.11",
+  "date": "2026-12-09",
+  "notes": "## Snapwright 1.4.11\n\n- **Emoji stamps:** with the Stamp tool, click **Emoji…** next to the stamp list to pick from 72 common emoji (faces, hands, marks, objects, arrows). Your recently used ones appear at the top.\n  - Need a different one? Type or paste it into the box at the bottom, or press **Win + .** there to use Windows' own emoji panel.\n  - Emoji are drawn in full colour and stay sharp at any size. Like other stamps, they can be moved, resized, set to any opacity and undone, and they're kept in `.snapw` projects.\n  - Choosing a stamp from the Stamp list switches back to the drawn icon stamps.\n",
+  "url": "https://raw.githubusercontent.com/Validator-Risen/snapwright-releases/main/versions/1.4.11/Snapwright.exe",
+  "size": 2076672,
+  "sha256": "008b81fdcde6e526476bffe23df0d41dc7a54e908587e883348f1f295a61d067",
   "page": "https://github.com/Validator-Risen/snapwright-releases"
 }
