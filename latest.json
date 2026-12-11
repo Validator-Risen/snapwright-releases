@@ -1,9 +1,9 @@
 {
-  "version": "1.4.13",
+  "version": "1.4.14",
   "date": "2026-12-11",
-  "notes": "Every kind of capture now minimises the editor first and brings it back afterwards (screenshots, recordings, Step Capture, Grab Text, the ruler, QR Code, Search Google and Replace picture). Exporting guides and pictures is several times faster.",
-  "url": "https://raw.githubusercontent.com/Validator-Risen/snapwright-releases/main/versions/1.4.13/Snapwright.exe",
-  "size": 2167296,
-  "sha256": "8212da8ba381766a5dd6b12aa976d57f53ba54e78036f7ee3feb3c2285585cfb",
+  "notes": "Step Capture now opens a review: go through each step, fix its caption, crop or mark up the screenshot, remove steps you don't need, then Finish. Export the guide as a PDF, a Word document, numbered pictures (\"01 - Click the Save button.png\") or one page in the editor.",
+  "url": "https://raw.githubusercontent.com/Validator-Risen/snapwright-releases/main/versions/1.4.14/Snapwright.exe",
+  "size": 2347008,
+  "sha256": "39e89a5837771c255170ece1cbaf68a73a9483b8a6fc719454272eefd8e785ea",
   "page": "https://github.com/Validator-Risen/snapwright-releases"
 }
