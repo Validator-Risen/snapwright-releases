@@ -1,9 +1,9 @@
 {
-  "version": "1.4.14",
+  "version": "1.4.15",
   "date": "2026-12-11",
-  "notes": "Step Capture now opens a review: go through each step, fix its caption, crop or mark up the screenshot, remove steps you don't need, then Finish. Export the guide as a PDF, a Word document, numbered pictures (\"01 - Click the Save button.png\") or one page in the editor.",
-  "url": "https://raw.githubusercontent.com/Validator-Risen/snapwright-releases/main/versions/1.4.14/Snapwright.exe",
-  "size": 2347008,
-  "sha256": "39e89a5837771c255170ece1cbaf68a73a9483b8a6fc719454272eefd8e785ea",
+  "notes": "Step Capture review: changing a step marker's style (numbers or letters, colour, shape, size) on one step now changes it on every step, keeping each marker's own number.",
+  "url": "https://raw.githubusercontent.com/Validator-Risen/snapwright-releases/main/versions/1.4.15/Snapwright.exe",
+  "size": 2348032,
+  "sha256": "e484a280c9290d7725e6dfe3e871a69ab0aa48de268fca381f9e5c38bade651b",
   "page": "https://github.com/Validator-Risen/snapwright-releases"
 }
