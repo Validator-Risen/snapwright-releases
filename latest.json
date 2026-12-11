@@ -1,9 +1,9 @@
 {
-  "version": "1.4.11",
-  "date": "2026-12-09",
-  "notes": "## Snapwright 1.4.11\n\n- **Emoji stamps:** with the Stamp tool, click **Emoji…** next to the stamp list to pick from 72 common emoji (faces, hands, marks, objects, arrows). Your recently used ones appear at the top.\n  - Need a different one? Type or paste it into the box at the bottom, or press **Win + .** there to use Windows' own emoji panel.\n  - Emoji are drawn in full colour and stay sharp at any size. Like other stamps, they can be moved, resized, set to any opacity and undone, and they're kept in `.snapw` projects.\n  - Choosing a stamp from the Stamp list switches back to the drawn icon stamps.\n",
-  "url": "https://raw.githubusercontent.com/Validator-Risen/snapwright-releases/main/versions/1.4.11/Snapwright.exe",
-  "size": 2076672,
-  "sha256": "008b81fdcde6e526476bffe23df0d41dc7a54e908587e883348f1f295a61d067",
+  "version": "1.4.12",
+  "date": "2026-12-10",
+  "notes": "Step Capture: each screenshot is now a separate picture you can move, save on its own, save all at once, replace or copy. Step captions now say what you clicked, like \"Click the “Save” button in Notepad\" or \"Open the “Windows Version” list\". Tools like Blur and Crop now also work on pictures you add.",
+  "url": "https://raw.githubusercontent.com/Validator-Risen/snapwright-releases/main/versions/1.4.12/Snapwright.exe",
+  "size": 2156032,
+  "sha256": "32f8738b166bddcedcfac5c6f704eb9c0826d730dab8d36fd5052c4a28a8cc2a",
   "page": "https://github.com/Validator-Risen/snapwright-releases"
 }
