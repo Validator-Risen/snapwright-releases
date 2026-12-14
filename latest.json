@@ -1,9 +1,9 @@
 {
-  "version": "1.4.15",
-  "date": "2026-12-11",
-  "notes": "Step Capture review: changing a step marker's style (numbers or letters, colour, shape, size) on one step now changes it on every step, keeping each marker's own number.",
-  "url": "https://raw.githubusercontent.com/Validator-Risen/snapwright-releases/main/versions/1.4.15/Snapwright.exe",
-  "size": 2348032,
-  "sha256": "e484a280c9290d7725e6dfe3e871a69ab0aa48de268fca381f9e5c38bade651b",
+  "version": "1.4.16",
+  "date": "2026-12-14",
+  "notes": "Snapwright is now digitally signed: Windows shows the publisher as Brandon Lane instead of \"Unknown publisher\". No other changes from 1.4.15.",
+  "url": "https://raw.githubusercontent.com/Validator-Risen/snapwright-releases/main/versions/1.4.16/Snapwright.exe",
+  "size": 2360552,
+  "sha256": "ddee16132f872749da26f4ac0d85f884747b7597ea7435112ba87a6814605818",
   "page": "https://github.com/Validator-Risen/snapwright-releases"
 }
