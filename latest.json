@@ -1,9 +1,9 @@
 {
-  "version": "1.4.16",
-  "date": "2026-12-14",
-  "notes": "Snapwright is now digitally signed: Windows shows the publisher as Brandon Lane instead of \"Unknown publisher\". No other changes from 1.4.15.",
-  "url": "https://raw.githubusercontent.com/Validator-Risen/snapwright-releases/main/versions/1.4.16/Snapwright.exe",
-  "size": 2360552,
-  "sha256": "ddee16132f872749da26f4ac0d85f884747b7597ea7435112ba87a6814605818",
+  "version": "1.4.17",
+  "date": "2026-12-20",
+  "notes": "Edit GIFs like a video: in the GIF player choose Edit animation to play and scrub on a timeline, cut parts out, annotate any frame, and drag each annotation's bar to choose when it's on screen. Crop, resize, rotate and effects apply to every frame. Export as GIF or MP4.",
+  "url": "https://raw.githubusercontent.com/Validator-Risen/snapwright-releases/main/versions/1.4.17/Snapwright.exe",
+  "size": 2421992,
+  "sha256": "c2660ba7869358401e5b710ead9c4e3840494045b6bc69927cf40cb17c9f82a2",
   "page": "https://github.com/Validator-Risen/snapwright-releases"
 }
